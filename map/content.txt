@@ -1,0 +1,34 @@
+# Content for the rooms, items, npcs and machines in layout.txt
+# One entry per line, fields separated by ;
+#
+# ROOM;<room id>;<name>;<description>
+# ITEM;<item slot or room id>;<name>;<description>;<text shown when used>
+# NPC;<room id>;<name>;<dialogue>
+# MACHINE;<room id>;PRODUCER;<name>;<description>;<ON or OFF>;<resource made>;<amount>
+# MACHINE;<room id>;CONSUMER;<name>;<description>;<ON or OFF>;<resource used>;<amount>
+# MACHINE;<room id>;CONVERTER;<name>;<description>;<ON or OFF>;<resource used>;<amount>;<resource made>;<amount>
+# RESOURCE;<name>;<starting amount>
+
+ROOM;R0;Entrance Hall;The entrance hall features a welcoming flickering hearth. This is where your journey begins!
+ROOM;R1;Ancient Library;An ancient library filled with dusty spellbooks and containing the iron key.
+ROOM;R2;Herbal Greenhouse;A lush herbal greenhouse glowing with flora and housing the master gardener and the brass key.
+ROOM;R3;Grand Courtyard;A sprawling grand courtyard serving as the central hub.
+ROOM;R4;Alchemical Vault;A secure alchemical vault housing the mana reactor core.
+ROOM;R5;Conservatory;A peaceful conservatory housing the elixir heater unit.
+
+ITEM;ITEM_SLOT_0;iron_key;Unlocks R4, the Alchemical Vault;R4, the Alchemical Vault has been unlocked
+ITEM;ITEM_SLOT_1;brass_key;Unlocks R5, the Conservatory;R5, the Conservatory, has been unlocked
+ITEM;R3;gauge;Gives a boost in points;+10 points!
+
+NPC;R0;butler;Welcome, welcome, good luck!
+NPC;R2;gardener;There are sooo many weeds!!
+
+RESOURCE;mana;10
+RESOURCE;elixir;10
+MACHINE;R4;PRODUCER;reactor;Generates mana for the vault and manor;OFF;mana;3
+MACHINE;R5;PRODUCER;heater;Produces warm elixir in the conservatory;ON;elixir;2
+MACHINE;R3;CONVERTER;distiller;Distills elixir into concentrated mana each tick;OFF;elixir;2;mana;4
+MACHINE;R0;CONSUMER;hearth;Consumes mana to keep the entrance hearth burning;ON;mana;1
+MACHINE;R2;CONSUMER;misting;Uses elixir to keep the greenhouse flora hydrated;OFF;elixir;1
+
+# Milestone 2

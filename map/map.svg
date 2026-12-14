@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="840" viewBox="0 0 640 840" font-family="sans-serif">
+<rect x="0" y="0" width="640" height="840" fill="#ffffff"/>
+<text x="50" y="26" font-size="18" font-weight="bold">Layout map — axi617</text>
+<path d="M 285.0 300.0 Q 245.0 380.0 285.0 460.0" fill="none" stroke="#9c27b0" stroke-width="2" stroke-dasharray="6,4"/>
+<line x1="285.0" y1="300.0" x2="115.0" y2="300.0" stroke="#555555" stroke-width="2"/>
+<path d="M 115.0 300.0 Q 267.9681185468048 416.19274808803976 455.0 460.0" fill="none" stroke="#9c27b0" stroke-width="2" stroke-dasharray="6,4"/>
+<line x1="455.0" y1="460.0" x2="285.0" y2="460.0" stroke="#555555" stroke-width="2"/>
+<path d="M 285.0 460.0 Q 235.32462877829641 281.23379096153 115.0 140.0" fill="none" stroke="#9c27b0" stroke-width="2" stroke-dasharray="6,4"/>
+<line x1="285.0" y1="460.0" x2="285.0" y2="620.0" stroke="#555555" stroke-width="2"/>
+<rect x="220.0" y="250.0" width="130" height="100" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="285.0" y="272.0" font-size="16" font-weight="bold" text-anchor="middle">R0</text>
+<rect x="267.5" y="282.0" width="35.0" height="16" rx="4" fill="#2e7d32"/>
+<text x="285.0" y="295.0" font-size="9" fill="#ffffff" text-anchor="middle">START</text>
+<rect x="272.9" y="300.0" width="24.200000000000003" height="16" rx="4" fill="#1565c0"/>
+<text x="285.0" y="313.0" font-size="9" fill="#ffffff" text-anchor="middle">NPC</text>
+<rect x="50.0" y="250.0" width="130" height="100" rx="10" fill="#eef3fb" stroke="#5b7fb5" stroke-width="2"/>
+<text x="115.0" y="272.0" font-size="16" font-weight="bold" text-anchor="middle">R1</text>
+<rect x="70.5" y="282.0" width="89.0" height="16" rx="4" fill="#f9a825"/>
+<text x="115.0" y="295.0" font-size="9" fill="#000000" text-anchor="middle">HAS ITEM_SLOT_0</text>
+<rect x="390.0" y="410.0" width="130" height="100" rx="10" fill="#eef3fb" stroke="#5b7fb5" stroke-width="2"/>
+<text x="455.0" y="432.0" font-size="16" font-weight="bold" text-anchor="middle">R2</text>
+<rect x="410.5" y="442.0" width="89.0" height="16" rx="4" fill="#f9a825"/>
+<text x="455.0" y="455.0" font-size="9" fill="#000000" text-anchor="middle">HAS ITEM_SLOT_1</text>
+<rect x="442.9" y="460.0" width="24.200000000000003" height="16" rx="4" fill="#1565c0"/>
+<text x="455.0" y="473.0" font-size="9" fill="#ffffff" text-anchor="middle">NPC</text>
+<rect x="220.0" y="410.0" width="130" height="100" rx="10" fill="#eef3fb" stroke="#5b7fb5" stroke-width="2"/>
+<text x="285.0" y="432.0" font-size="16" font-weight="bold" text-anchor="middle">R3</text>
+<rect x="270.2" y="442.0" width="29.6" height="16" rx="4" fill="#f9a825"/>
+<text x="285.0" y="455.0" font-size="9" fill="#000000" text-anchor="middle">ITEM</text>
+<rect x="50.0" y="90.0" width="130" height="100" rx="10" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<text x="115.0" y="112.0" font-size="16" font-weight="bold" text-anchor="middle">R4</text>
+<rect x="94.8" y="122.0" width="40.400000000000006" height="16" rx="4" fill="#c62828"/>
+<text x="115.0" y="135.0" font-size="9" fill="#ffffff" text-anchor="middle">LOCKED</text>
+<rect x="65.1" y="140.0" width="99.80000000000001" height="16" rx="4" fill="#c62828"/>
+<text x="115.0" y="153.0" font-size="9" fill="#ffffff" text-anchor="middle">needs ITEM_SLOT_0</text>
+<rect x="220.0" y="570.0" width="130" height="100" rx="10" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<text x="285.0" y="592.0" font-size="16" font-weight="bold" text-anchor="middle">R5</text>
+<rect x="264.8" y="602.0" width="40.400000000000006" height="16" rx="4" fill="#c62828"/>
+<text x="285.0" y="615.0" font-size="9" fill="#ffffff" text-anchor="middle">LOCKED</text>
+<rect x="235.1" y="620.0" width="99.80000000000001" height="16" rx="4" fill="#c62828"/>
+<text x="285.0" y="633.0" font-size="9" fill="#ffffff" text-anchor="middle">needs ITEM_SLOT_1</text>
+<text x="250.11733955100328" y="369.76532089799343" font-size="10" fill="#9c27b0" text-anchor="middle">SOUTH</text>
+<text x="250.11733955100328" y="390.23467910200657" font-size="10" fill="#9c27b0" text-anchor="middle">WEST</text>
+<text x="177.1129769584396" y="347.1802722900192" font-size="10" fill="#9c27b0" text-anchor="middle">SOUTH</text>
+<text x="379.05537144891184" y="442.2119873443591" font-size="10" fill="#9c27b0" text-anchor="middle">NORTH</text>
+<text x="264.11671817250925" y="384.84756464283015" font-size="10" fill="#9c27b0" text-anchor="middle">NORTH</text>
+<text x="165.58388234988203" y="199.3739913296495" font-size="10" fill="#9c27b0" text-anchor="middle">SOUTH</text>
+<line x1="50" y1="800.0" x2="90" y2="800.0" stroke="#555555" stroke-width="2"/>
+<text x="96" y="804.0" font-size="11">direct exit</text>
+<path d="M 220 800.0 Q 240 785.0 260 800.0" fill="none" stroke="#9c27b0" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="266" y="804.0" font-size="11">non-adjacent exit (direction labelled at each end)</text>
+<text x="50" y="822.0" font-size="11">Boxes: green = start, red border = locked, chips = LOCKED/HAS/ITEM/NPC</text>
+</svg>
